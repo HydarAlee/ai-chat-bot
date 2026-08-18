@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+bun.lock
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.development
+.env.test.local
+.env.production.local
+server/.env
+
+# Misc
+.DS_Store
+*.pem
+# Nested node modules
+admin/node_modules/
+client/node_modules/
+server/node_modules/
+
